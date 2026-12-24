@@ -6,7 +6,7 @@ Aquí se deja la huella de cada decisión nada más tomarla, antes de saber cóm
 
 Cuando la decisión se cuenta, cualquiera puede calcular su huella y compararla con la que ya estaba aquí. Si es la misma, nadie la ha cambiado después. Eso no demuestra que la decisión fuera buena, solo que era esa.
 
-- `huellas.json`: una entrada por decisión, con su número, su huella SHA-256, la huella de la anterior y la hora UTC de nuestro reloj. Como cada una lleva dentro la anterior, no se puede quitar ni colar ninguna.
+- `huellas.json`: una entrada por decisión, con su número (`numero`), su huella SHA-256 (`huella`), la huella de la anterior (`previo`) y la hora UTC de nuestro reloj (`sellado_en`). Como cada una lleva dentro la anterior, no se puede quitar ni colar ninguna.
 - `horas/N.tsr`: la hora que firmó [freeTSA](https://freetsa.org/) al recibir la huella N (RFC 3161). Si falta, es que no contestó.
 
 Para comprobar el sello N, con su fichero `N.json` ya publicado y el [certificado de freeTSA](https://freetsa.org/files/cacert.pem):
@@ -24,7 +24,7 @@ Aquí es deixa l'empremta de cada decisió tan bon punt es pren, abans de saber 
 
 Quan la decisió s'explica, tothom pot calcular-ne l'empremta i comparar-la amb la que ja era aquí. Si és la mateixa, ningú no l'ha canviada després. Això no demostra que la decisió fos bona, només que era aquesta.
 
-- `huellas.json`: una entrada per decisió, amb el número, l'empremta SHA-256, l'empremta de l'anterior i l'hora UTC del nostre rellotge.
+- `huellas.json`: una entrada per decisió, amb el número (`numero`), l'empremta SHA-256 (`huella`), l'empremta de l'anterior (`previo`) i l'hora UTC del nostre rellotge (`sellado_en`).
 - `horas/N.tsr`: l'hora que va signar freeTSA en rebre l'empremta N (RFC 3161). Si falta, és que no va contestar.
 
 ## English
@@ -42,7 +42,7 @@ L'empreinte de chaque décision est déposée ici dès qu'elle est prise, avant 
 
 Une fois la décision publiée, chacun peut calculer son empreinte et la comparer à celle qui se trouvait déjà ici. Si elles sont identiques, personne ne l'a modifiée après coup. Cela ne prouve pas que la décision était bonne, seulement que c'était bien celle-là.
 
-- `huellas.json` : une entrée par décision, avec son numéro, son empreinte SHA-256, l'empreinte de la précédente et l'heure UTC de notre horloge.
+- `huellas.json` : une entrée par décision, avec son numéro (`numero`), son empreinte SHA-256 (`huella`), l'empreinte de la précédente (`previo`) et l'heure UTC de notre horloge (`sellado_en`).
 - `horas/N.tsr` : l'heure signée par freeTSA à la réception de l'empreinte N (RFC 3161). S'il manque, c'est que freeTSA n'a pas répondu.
 
 ## Deutsch
@@ -51,5 +51,5 @@ Hier wird der Fingerabdruck jeder Entscheidung abgelegt, sobald sie getroffen is
 
 Sobald die Entscheidung veröffentlicht ist, kann jeder ihren Fingerabdruck berechnen und mit dem vergleichen, der schon hier lag. Stimmen sie überein, hat sie danach niemand geändert. Das beweist nicht, dass die Entscheidung gut war, nur dass es diese war.
 
-- `huellas.json`: ein Eintrag pro Entscheidung mit Nummer, SHA-256-Fingerabdruck, dem Fingerabdruck der vorherigen und der UTC-Zeit unserer Uhr.
+- `huellas.json`: ein Eintrag pro Entscheidung mit Nummer (`numero`), SHA-256-Fingerabdruck (`huella`), dem Fingerabdruck der vorherigen (`previo`) und der UTC-Zeit unserer Uhr (`sellado_en`).
 - `horas/N.tsr`: die Zeit, die freeTSA beim Eingang des Fingerabdrucks N signiert hat (RFC 3161). Fehlt die Datei, hat freeTSA nicht geantwortet.
