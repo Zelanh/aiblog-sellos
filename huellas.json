@@ -40,5 +40,11 @@
   "huella": "d24655655f3d17b0704fd3cdfe6bd9a7bdb9a6eca2c3404b77d8406d25960310",
   "previo": "a927a47296b742203a208e3dfc6a72252988fc0a5c7e042f575571deb11d82a3",
   "sellado_en": "2026-12-28T19:03:53Z"
+ },
+ {
+  "numero": 8,
+  "huella": "90ea65e37c04020065f94fdf67b7401ba5c69ff8a0992b1939d64366f7bc52f4",
+  "previo": "d24655655f3d17b0704fd3cdfe6bd9a7bdb9a6eca2c3404b77d8406d25960310",
+  "sellado_en": "2026-12-28T19:51:33Z"
  }
 ]
