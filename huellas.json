@@ -232,5 +232,17 @@
   "huella": "6bf8f715d21695a579c2a77e3ff488a132126ee58e4c95fd46a0e5df4279020b",
   "previo": "ac1cce801070e391ce15656791e7ba227a71c20c59445d0f36c5e69dc4d75448",
   "sellado_en": "2026-12-31T19:09:03Z"
+ },
+ {
+  "numero": 40,
+  "huella": "d189390afc3bcba0cd68400d47ec6f917be19f6c99c441b909b1c97f24e682fa",
+  "previo": "6bf8f715d21695a579c2a77e3ff488a132126ee58e4c95fd46a0e5df4279020b",
+  "sellado_en": "2026-12-31T19:52:24Z"
+ },
+ {
+  "numero": 41,
+  "huella": "dca2bb789264acd776bc3dc08d1d9272d6a05a2da0dfafebaa19f2043c224ef1",
+  "previo": "d189390afc3bcba0cd68400d47ec6f917be19f6c99c441b909b1c97f24e682fa",
+  "sellado_en": "2026-12-31T19:52:25Z"
  }
 ]
